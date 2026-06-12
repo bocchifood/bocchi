@@ -1,0 +1,84 @@
+.edit-post-container{
+    max-width: 700px;
+    margin: 50px auto;
+    padding: 40px;
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.edit-post-title{
+    text-align: center;
+    margin-bottom: 30px;
+    color: #5c4033;
+}
+
+.edit-current-images{
+    margin-bottom: 25px;
+}
+
+.edit-current-images-title{
+    margin-bottom: 10px;
+    color: #5c4033;
+    font-weight: bold;
+}
+
+.edit-current-images-list{
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.edit-current-image{
+    border-radius: 8px;
+}
+
+.edit-form-group{
+    margin-bottom: 20px;
+}
+
+.edit-label{
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #5c4033;
+}
+
+.edit-input{
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+
+.edit-file-input{
+    width: 100%;
+}
+
+.edit-submit-area{
+    margin-top: 30px;
+    text-align: center;
+}
+
+.edit-submit-btn{
+    background-color: #8b5e3c;
+    color: white;
+    border: none;
+    padding: 12px 40px;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.edit-submit-btn:hover{
+    opacity: 0.8;
+}
+
+.edit-back-link{
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    text-decoration: none;
+    color: #8b5e3c;
+}

@@ -1,0 +1,62 @@
+<h3>投稿詳細</h3>
+<div class="tweet-meta">
+  <p>📍 <%= @tweet.address %></p>
+  <p>🍽️ <%= @tweet.food %></p>
+  <p>🕒 <%= @tweet.created_at.strftime("%Y/%m/%d") %></p>
+  <p>＃  <%= @tweet.genre %></p>
+  <% if @tweet.images.attached? && @tweet.images.any? %>
+  <div class="swiper mySwiper">
+  <div class="swiper-wrapper">
+
+ <% @tweet.images.each do |image| %>
+  <div class="swiper-slide">
+    <%= image_tag image, class: "tweet-image" %>
+  </div>
+ <% end %>
+
+  </div>
+
+  <div class="swiper-pagination"></div>
+  <div class="swiper-button-next"></div>
+  <div class="swiper-button-prev"></div>
+</div>
+  <% end %>
+
+ <div class="like-section">
+  <% if user_signed_in? %>
+    <% if current_user.already_liked?(@tweet) %>
+      <%= link_to tweet_like_path(@tweet), data: { turbo_method: :delete } do %>
+        ❤️ いいね（<%= @tweet.likes.count %>）
+      <% end %>
+    <% else %>
+      <%= link_to tweet_likes_path(@tweet), data: { turbo_method: :post } do %>
+        🤍 いいね（<%= @tweet.likes.count %>）
+      <% end %>
+    <% end %>
+  <% else %>
+    ❤️ いいね数：<%= @tweet.likes.count %>
+  <% end %>
+ </div>
+
+<h3>❤️ いいねしたユーザー</h3>
+<ul>
+  <% @tweet.liked_users.each do |user| %>
+    <li><%= user.email %></li>
+  <% end %>
+</ul>
+
+<div class="actions">
+  <%= link_to "← 投稿一覧に戻る", tweets_path, class: "action-link back" %>
+
+  <% if user_signed_in? && current_user == @tweet.user %>
+    <%= link_to "編集", edit_tweet_path(@tweet.id), class: "action-link edit" %>
+
+    <%= link_to "削除",
+        tweet_path(@tweet.id),
+        data: { turbo_method: :delete, turbo_confirm: "本当に削除する？" },
+        class: "action-link delete" %>
+  <% end %>
+</div>
+
+
+<%= link_to "投稿一覧に戻る", tweets_path %>

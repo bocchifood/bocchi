@@ -1,0 +1,48 @@
+<%= form_with model: @perfume, local: true, html: { class: 'form-horizontal', role: 'form' } do |f| %>
+            <div class="container-sindan">
+                <div class="row">
+                    <div class="col-12">
+                        <p>Question1. 知らないお店を見つけたら？</p>
+                    </div>
+                    <div class="col-6">
+                        <p><%= f.check_box :question, {multiple: true}, "1", nil %>まず口コミを調べる</p>
+                    </div>
+                    <div class="col-6">
+                        <p><%= f.check_box :question, {multiple: true}, "2", nil %>とりあえず入ってみる</p>
+                    </div>
+
+                    <div class="col-12">
+                        <p>Question2. 1人でご飯を食べるなら？</p>
+                    </div>
+                    <div class="col-6">
+                        <p><%= f.check_box :question, {multiple: true}, "1", nil %>ゆっくり過ごしたい</p>
+                    </div>
+                    <div class="col-6">
+                        <p><%= f.check_box :question, {multiple: true}, "2", nil %>食べたらすぐに帰りたい</p>
+                    </div>
+
+                    <div class="col-12">
+                        <p>Question3. 初めてのお店でも？</p>
+                    </div>
+                    <div class="col-6">
+                        <p><%= f.check_box :question, {multiple: true}, "1", nil %>少し緊張する</p>
+                    </div>
+                    <div class="col-6">
+                        <p><%= f.check_box :question, {multiple: true}, "2", nil %>気にせず入る</p>
+                    </div>
+
+                    <div class="col-12">
+                        <p>Question4. お店選びで重要視するのは？</p>
+                    </div>
+                    <div class="col-6">
+                        <p><%= f.check_box :question, {multiple: true}, "1", nil %>落ち着ける雰囲気</p>
+                    </div>
+                    <div class="col-6">
+                        <p><%= f.check_box :question, {multiple: true}, "2", nil %>食べたいもの</p>
+                    </div>
+                </div>
+            </div>
+            <div class="sindanbotan">
+                <%= f.submit "post" %>
+            </div>
+<% end %>
