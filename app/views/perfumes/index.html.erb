@@ -1,3 +1,21 @@
-<h1>あなたにおすすめの1人ご飯を診断！</h1>
+<div class="video-container">
 
-<%= link_to "診断を始める", new_perfume_path %>
+  <video autoplay muted loop playsinline class="bg-video">
+    <source src="<%= asset_path('moving.diagnosis2.mp4') %>" type="video/mp4">
+  </video>
+
+  <div class="overlay"></div>
+
+<div class="diagnosis-top">
+  <h1>🍽️ ひとりごはん診断</h1>
+
+  <p>
+    4つの質問に答えるだけ！<br>
+    あなたにぴったりの一人飯スタイルを診断します。
+  </p>
+
+  <%= link_to "診断スタート", new_perfume_path, class: "start-btn" %>
+
+</div>
+
+</div>
