@@ -205,3 +205,10 @@
   border-radius: 15px;
   display: block;
 }
+
+.type-character{
+  width:350px;
+  display:block;
+  margin:0 auto 20px;
+  margin-right: 120px;
+}

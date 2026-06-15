@@ -43,65 +43,77 @@
 
     <% if t.question == "1111" %>
     <h2>のんびり派</h2>
-    
+    <%= image_tag "cat.png", class: "type-character" %>    
 
     <% elsif t.question == "1112" %>
     <h2>じっくりごはん派</h2>
-    
+    <%= image_tag "tanuki.png", class: "type-character" %>    
 
     <% elsif t.question == "1121" %>
      <h2>のんびり派</h2>
+     <%= image_tag "cat.png", class: "type-character" %>    
      
     <% elsif t.question == "1122" %>
     <h2>じっくりごはん派</h2>
+    <%= image_tag "tanuki.png", class: "type-character" %>    
     
 
     <% elsif t.question == "1211" %>
    <h2>サク飯派</h2>
-  
+   <%= image_tag "rabbit.png", class: "type-character" %>    
 
     <% elsif t.question == "1212" %>
     <h2>サク飯派</h2>
-    
+    <%= image_tag "rabbit.png", class: "type-character" %>    
 
     <% elsif t.question == "1221" %>
     <h2>開拓派</h2>
+    <%= image_tag "fox.png", class: "type-character" %>    
     
 
     <% elsif t.question == "1222" %>
     <h2>開拓派</h2>
+    <%= image_tag "fox.png", class: "type-character" %>    
     
 
     <% elsif t.question == "2111" %>
     <h2>のんびり派</h2>
+    <%= image_tag "cat.png", class: "type-character" %>    
     
 
     <% elsif t.question == "2112" %>
     <h2>じっくりごはん派</h2>
+    <%= image_tag "tanuki.png", class: "type-character" %>    
     
 
     <% elsif t.question == "2121" %>
     <h2>のんびり派</h2>
+    <%= image_tag "cat.png", class: "type-character" %>    
     
 
     <% elsif t.question == "2122" %>
     <h2>じっくりごはん派</h2>
+    <%= image_tag "tanuki.png", class: "type-character" %>    
    
 
     <% elsif t.question == "2211" %>
     <h2>サク飯派</h2>
+    <%= image_tag "rabbit.png", class: "type-character" %>    
     
 
     <% elsif t.question == "2212" %>
    <h2>サク飯派</h2>
+   <%= image_tag "rabbit.png", class: "type-character" %>    
    
 
     <% elsif t.question == "2221" %>
     <h2>開拓派</h2>
+    <%= image_tag "fox.png", class: "type-character" %>    
     
 
     <% elsif t.question == "2222" %>
     <h2>最強タイプ</h2>
+    <%= image_tag "dragon.png", class: "type-character" %>    
     
 
 
@@ -113,7 +125,7 @@
 </div> <!-- mypage-container終了 -->
 
 
-<h2>ユーザーの投稿一覧</h2>
+<h1>ユーザーの投稿一覧</h1>
 
 <div class="post-grid">
 
@@ -142,7 +154,7 @@
 
 
 
-<h2>ユーザーがいいねした投稿一覧</h2>
+<h1>ユーザーがいいねした投稿一覧</h1>
 
 <div class="tweets-container">
 <% @user.liked_tweets.each do |t| %>
