@@ -1,121 +1,125 @@
-<%= form_with model: @perfume, local: true, html: { class: 'form-horizontal', role: 'form' } do |f| %>
-            <div class="container-sindan">
-                <div class="row">
-                    <div class="col-12">
-                        <p class="question-title">Q1. 知らないお店を見つけたら？</p>
-                    </div>
+<div class="diagnosis-page">
+   <%= form_with model: @perfume, local: true, html: { class: 'form-horizontal', role: 'form' } do |f| %>
+                <div class="container-sindan">
+                    <div class="row">
+                        <div class="col-12">
+                            <p class="question-title">Q1. 知らないお店を見つけたら？</p>
+                        </div>
+                        <div class="question-options">
+                                <label class="choice-card">
+
+                                <%= image_tag "kutikomi.png", class: "choice-image" %>
+
+                                <div class="choice-text">
+                                    <span>まず口コミを調べる</span>
+                                    <%= f.check_box :question, {multiple: true}, "1", nil %>
+                                </div>
+
+                                </label>
+                            
+                                <label class="choice-card">
+
+                                <%= image_tag "entershop.png", class: "choice-image" %>
+
+                                <div class="choice-text">
+                                    <span>とりあえず入ってみる</span>
+                                    <%= f.check_box :question, {multiple: true}, "2", nil %>
+                                </div>
+
+                                </label>
+                                    
+
+                            </div>
+
+                        <div class="col-12">
+                            <p class="question-title">Q2. 1人でご飯を食べるなら？</p>
+                        </div>
                     <div class="question-options">
-                            <label class="choice-card">
+                                <label class="choice-card">
 
-                            <%= image_tag "kutikomi.png", class: "choice-image" %>
+                                <%= image_tag "yukkuri.png", class: "choice-image" %>
 
-                            <div class="choice-text">
-                                <span>まず口コミを調べる</span>
-                                <%= f.check_box :question, {multiple: true}, "1", nil %>
-                            </div>
-
-                            </label>
-                        
-                            <label class="choice-card">
-
-                            <%= image_tag "entershop.png", class: "choice-image" %>
-
-                            <div class="choice-text">
-                                <span>とりあえず入ってみる</span>
-                                <%= f.check_box :question, {multiple: true}, "2", nil %>
-                            </div>
-
-                            </label>
+                                <div class="choice-text">
+                                    <%= f.check_box :question, {multiple: true}, "1", nil %>
+                                    <span>ゆっくり過ごしたい</span>
                                 
+                                </div>
 
+                                </label>
+                            
+                                <label class="choice-card">
+
+                                <%= image_tag "kaeritai.png", class: "choice-image" %>
+
+                                <div class="choice-text">
+                                    <%= f.check_box :question, {multiple: true}, "2", nil %>
+                                    <span>食べたらすぐに帰りたい</span>
+                                    
+                                </div>
+
+                                </label>
+                                    
+
+                            </div>
+                            <p class="question-title">Q3. 初めてのお店に入るときは？</p>
                         </div>
+                    <div class="question-options">
+                                <label class="choice-card">
 
-                    <div class="col-12">
-                        <p class="question-title">Q2. 1人でご飯を食べるなら？</p>
+                                <%= image_tag "kinntyou.png", class: "choice-image" %>
+
+                                <div class="choice-text">
+                                    <%= f.check_box :question, {multiple: true}, "1", nil %>
+                                    <span>少し緊張する</span> 
+                                </div>
+
+                                </label>
+                            
+                                <label class="choice-card">
+
+                                <%= image_tag "kinisezu.png", class: "choice-image" %>
+
+                                <div class="choice-text">
+                                    <%= f.check_box :question, {multiple: true}, "2", nil %>
+                                    <span>気にせず入る</span>
+                                </div>
+
+                                </label>
+                                    
+
+                            </div>
+
+                        <div class="col-12">
+                            <p class="question-title">Q4. お店選びで1番大切なのは？</p>
+                    <div class="question-options">
+                                <label class="choice-card">
+
+                                <%= image_tag "otituku.png", class: "choice-image" %>
+
+                                <div class="choice-text">
+                                    <%= f.check_box :question, {multiple: true}, "1", nil %>
+                                    <span>落ち着ける雰囲気</span>
+                                </div>
+
+                                </label>
+                            
+                                <label class="choice-card">
+
+                                <%= image_tag "tabetaimono.png", class: "choice-image" %>
+
+                                <div class="choice-text">
+                                    <%= f.check_box :question, {multiple: true}, "2", nil %>
+                                    <span>食べたいもの</span>
+                                </div>
+
+                                </label>
+                                    
+
+                            </div>
                     </div>
-                   <div class="question-options">
-                            <label class="choice-card">
-
-                            <%= image_tag "yukkuri.png", class: "choice-image" %>
-
-                            <div class="choice-text">
-                                <span>ゆっくり過ごしたい</span>
-                                <%= f.check_box :question, {multiple: true}, "1", nil %>
-                            </div>
-
-                            </label>
-                        
-                            <label class="choice-card">
-
-                            <%= image_tag "kaeritai.png", class: "choice-image" %>
-
-                            <div class="choice-text">
-                                <span>食べたらすぐに帰りたい</span>
-                                <%= f.check_box :question, {multiple: true}, "2", nil %>
-                            </div>
-
-                            </label>
-                                
-
-                        </div>
-                        <p class="question-title">Q3. 初めてのお店に入るときは？</p>
-                    </div>
-                   <div class="question-options">
-                            <label class="choice-card">
-
-                            <%= image_tag "kinntyou.png", class: "choice-image" %>
-
-                            <div class="choice-text">
-                                <span>少し緊張する</span>
-                                <%= f.check_box :question, {multiple: true}, "1", nil %>
-                            </div>
-
-                            </label>
-                        
-                            <label class="choice-card">
-
-                            <%= image_tag "kinisezu.png", class: "choice-image" %>
-
-                            <div class="choice-text">
-                                <span>気にせず入る</span>
-                                <%= f.check_box :question, {multiple: true}, "2", nil %>
-                            </div>
-
-                            </label>
-                                
-
-                        </div>
-
-                    <div class="col-12">
-                        <p class="question-title">Q4. お店選びで1番大切なのは？</p>
-                   <div class="question-options">
-                            <label class="choice-card">
-
-                            <%= image_tag "otituku.png", class: "choice-image" %>
-
-                            <div class="choice-text">
-                                <span>落ち着ける雰囲気</span>
-                                <%= f.check_box :question, {multiple: true}, "1", nil %>
-                            </div>
-
-                            </label>
-                        
-                            <label class="choice-card">
-
-                            <%= image_tag "tabetaimono.png", class: "choice-image" %>
-
-                            <div class="choice-text">
-                                <span>食べたいもの</span>
-                                <%= f.check_box :question, {multiple: true}, "2", nil %>
-                            </div>
-
-                            </label>
-                                
-
-                        </div>
                 </div>
-            </div>
-           <div class="sindanbotan">
-            <%= f.submit "診断結果を見る", class: "result-btn" %>
-            </div>
-<% end %>
+            <div class="sindanbotan">
+                <%= f.submit "診断結果を見る", class: "result-btn" %>
+                </div>
+    <% end %>
+</div>

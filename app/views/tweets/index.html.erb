@@ -4,10 +4,10 @@
       class: "home-logo" %>
 
   <p class="home-subtitle">
-    今日の“ひとり時間”を少しだけやさしく。
+   ～ 池袋で見つける自分だけのごはん時間。～
   </p>
 
-<%= link_to "診断する", perfumes_path, class: "home-btn" %>
+<%= link_to "あなたに合うお店を見つける", perfumes_path, class: "home-btn" %>
 
 <div class="quick-links">
 
@@ -26,13 +26,13 @@
 </div>
   
   
-<h3>投稿を検索</h3>
+<h3 class="search-title">投稿を検索</h3>
  <%= form_tag({controller:"tweets",action:"index"}, method: :get) do %>
    <%= text_field_tag :search, nil, class: "search-box" %>
    <%= submit_tag '検索する', class: "search-btn" %>
 <% end %>
 
-<h3>みんなの投稿</h3>
+<h3 class="post-title">みんなの投稿</h3>
 
 
 

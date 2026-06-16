@@ -1,150 +1,481 @@
-        <%= link_to "診断を始める", new_perfume_path, class: "btn" %>
-
+        
+    <div class="tweet">
         <div class="intoro">
             <h5>診断結果</h5>
             <p>あなたにぴったりのごはんスタイルは？</p>
         </div>
         <div class="tweet-container">
-            <div class="tweet">
+            
+                
                 <% if @perfume.question == "1111" %>
+                 <div class="tweet sakumesi-result">
                 <h2>のんびり派</h2>
-                <p>一人の時間を大切にするあなたには、落ち着いて過ごせるお店がおすすめ！食事だけでなく、その場の雰囲気や居心地も楽しみたいタイプです。</p>
-                <p>おすすめジャンル</p>
-                <p>1位集中カフェ</p>
-                <p>2位喫茶店</p>
-                <p>3位軽食カフェ</p>
+                <%= image_tag "cat.png", class: "result-illustration" %>
+                <p class="result-description">一人の時間を大切にするあなたには、落ち着いて過ごせるお店がおすすめ！<br>食事だけでなく、その場の雰囲気や居心地も楽しみたいタイプです。</p>
+                <div class="genre-section">
+                <p class="genre-title">おすすめジャンル</p>
+                <p><SPAN CLASS="MEDAL">１位</SPAN>集中カフェ</p>
+                <p><SPAN CLASS="MEDAL">２位</SPAN>喫茶店</p>
+                <p><SPAN CLASS="MEDAL">３位</SPAN>軽食カフェ</p>
+                </div>
+
+                <div class="shop-section">
+                <h3>おすすめのお店</h3>
+
+                <ul>
+                    <li>
+                    <a href="https://tabelog.com/tokyo/A1305/A130501/13292345/" target="_blank">
+                        COMFORT Stand Ikebukuro 
+                    </a>
+                    </li>
+
+                    <li>
+                    <a href="https://tabelog.com/tokyo/A1305/A130501/13175074/" target="_blank">
+                        COFFEE VALLEY 
+                    </a>
+                    </li>
+                </ul>
+                
+                </div>
+                </div>
                  
-
+                
                 <% elsif @perfume.question == "1112" %>
+                 <div class="tweet sakumesi-result">
                <h2>じっくりごはん派</h2>
-                <p>せっかくの外食だからこそ、食事そのものを楽しみたいあなた。一人だからこそ、自分のペースでゆっくり味わえるお店が向いています。</p>
-                <p>おすすめジャンル</p>
-                <p>1位和食</p>
-                <p>2位洋食</p>
-                <p>3位イタリアン</p>
+                <%= image_tag "tanuki.png", class: "result-illustration" %>
+                <p class="result-description">せっかくの外食だからこそ、食事そのものを楽しみたいあなた。<br>一人だからこそ、自分のペースでゆっくり味わえるお店が向いています。</p>
+                 <div class="genre-section">
+                <p class="genre-title">おすすめジャンル</p>
+                <p><SPAN CLASS="MEDAL">１位</SPAN>和食</p>
+                <p><SPAN CLASS="MEDAL">２位</SPAN>洋食</p>
+                <p><SPAN CLASS="MEDAL">３位</SPAN>イタリアン</p>
 
+                <div class="shop-section">
+                <h3>おすすめのお店</h3>
+
+                <ul>
+                    <li>
+                    <a href="https://tabelog.com/tokyo/A1305/A130501/13302457/" target="_blank">
+                        竈門ご飯 一穀 池袋西口店
+                    </a>
+                    </li>
+
+                    <li>
+                    <a href="https://tabelog.com/tokyo/A1305/A130501/13138302/" target="_blank">
+                        おぼんdeごはん ルミネ池袋店
+                    </a>
+                    </li>
+                </ul>
+                </div>
+                </div>
 
                 <% elsif @perfume.question == "1121" %>
+                 <div class="tweet sakumesi-result">
                <h2>のんびり派</h2>
-                <p>一人の時間を大切にするあなたには、落ち着いて過ごせるお店がおすすめ！食事だけでなく、その場の雰囲気や居心地も楽しみたいタイプです。</p>
-                <p>おすすめジャンル</p>
-                <p>1位喫茶店</p>
-                <p>2位軽食カフェ</p>
-                <p>3位集中カフェ</p>
+                <%= image_tag "cat.png", class: "result-illustration" %>
+                <p class="result-description">一人の時間を大切にするあなたには、落ち着いて過ごせるお店がおすすめ！<br>食事だけでなく、その場の雰囲気や居心地も楽しみたいタイプです。</p>
+                 <div class="genre-section">
+                <p class="genre-title">おすすめジャンル</p>
+                <p><SPAN CLASS="MEDAL">１位</SPAN>喫茶店</p>
+                <p><SPAN CLASS="MEDAL">２位</SPAN>軽食カフェ</p>
+                <p><SPAN CLASS="MEDAL">３位</SPAN>集中カフェ</p>
+
+                <div class="shop-section">
+                <h3>おすすめのお店</h3>
+
+                <ul>
+                    <li>
+                    <a href="https://tabelog.com/tokyo/A1305/A130501/13003865/" target="_blank">
+                        タカセ 池袋本店2階
+                    </a>
+                    </li>
+
+                    <li>
+                    <a href="https://tabelog.com/tokyo/A1305/A130501/13089625/" target="_blank">
+                        炭火焼珈琲 蔵
+                    </a>
+                    </li>
+                </ul>
+                </div>
 
                 <% elsif @perfume.question == "1122" %>
+                 <div class="tweet sakumesi-result">
                <h2>じっくりごはん派</h2>
-                <p>せっかくの外食だからこそ、食事そのものを楽しみたいあなた。一人だからこそ、自分のペースでゆっくり味わえるお店が向いています。</p>
-                <p>おすすめジャンル</p>
-                <p>1位イタリアン</p>
-                <p>2位洋食</p>
-                <p>3位和食</p>
+                <%= image_tag "tanuki.png", class: "result-illustration" %>
+                <p class="result-description">せっかくの外食だからこそ、食事そのものを楽しみたいあなた。<br>一人だからこそ、自分のペースでゆっくり味わえるお店が向いています。</p>
+                 <div class="genre-section">
+                <p class="genre-title">おすすめジャンル</p>
+                <p><SPAN CLASS="MEDAL">１位</SPAN>イタリアン</p>
+                <p><SPAN CLASS="MEDAL">２位</SPAN>洋食</p>
+                <p><SPAN CLASS="MEDAL">３位</SPAN>和食</p>
+
+                <div class="shop-section">
+                <h3>おすすめのお店</h3>
+
+                <ul>
+                    <li>
+                    <a href="https://tabelog.com/tokyo/A1305/A130501/13318039/" target="_blank">
+                        gra pasta&pizza
+                    </a>
+                    </li>
+
+                    <li>
+                    <a href="https://tabelog.com/tokyo/A1305/A130501/13127496/" target="_blank">
+                        ミラネーゼ 池袋店
+                    </a>
+                    </li>
+                </ul>
+                </div>
 
 
                 <% elsif @perfume.question == "1211" %>
+                <div class="tweet sakumesi-result">
                 <h2>サク飯派</h2>
-                <p>気軽さと効率を大切にするあなた。今食べたい！」と思ったときにサッと入れて、サッと満足できるお店との相性が抜群です。</p>
-                <p>おすすめジャンル</p>
-                <p>1位ファーストフード</p>
-                <p>2位丼もの</p>
-                <p>3位ラーメン</p>
+                 <%= image_tag "rabbit.png", class: "result-illustration" %>
+                <p class="result-description">気軽さと効率を大切にするあなた。<br>「今食べたい！」と思ったときにサッと入れてサッと満足できるお店との相性が抜群です。</p>
+                 <div class="genre-section">
+                <p class="genre-title">おすすめジャンル</p>
+                <p><SPAN CLASS="MEDAL">１位</SPAN>ファーストフード</p>
+                <p><SPAN CLASS="MEDAL">２位</SPAN>丼もの</p>
+                <p><SPAN CLASS="MEDAL">３位</SPAN>ラーメン</p>
+                <div class="shop-section">
+                <h3>おすすめのお店</h3>
 
+                <ul>
+                    <li>
+                    <a href="https://tabelog.com/tokyo/A1305/A130501/13120966/" target="_blank">
+                        マクドナルド池袋西口店
+                    </a>
+                    </li>
+
+                    <li>
+                    <a href="https://tabelog.com/tokyo/A1305/A130501/13045764/" target="_blank">
+                        マクドナルド池袋北口店
+                    </a>
+                    </li>
+
+                    <li>
+                    <a href="https://tabelog.com/tokyo/A1305/A130501/13102211/" target="_blank">
+                        マクドナルドLABI前店
+                    </a>
+                    </li>
+
+                    <li>
+                    <a href="https://tabelog.com/tokyo/A1305/A130501/13115627/" target="_blank">
+                        マクドナルド池袋東口店
+                    </a>
+                    </li>
+                </ul>
+                </div>
 
                 <% elsif @perfume.question == "1212" %>
+                 <div class="tweet sakumesi-result">
                <h2>サク飯派</h2>
-                <p>気軽さと効率を大切にするあなた。今食べたい！」と思ったときにサッと入れて、サッと満足できるお店との相性が抜群です。</p>
-                <p>おすすめジャンル</p>
-                <p>1位ラーメン</p>
-                <p>2位ファーストフード</p>
-                <p>3位丼もの</p>
+                <%= image_tag "rabbit.png", class: "result-illustration" %>
+                <p class="result-description">気軽さと効率を大切にするあなた。<br>「今食べたい！」と思ったときにサッと、サッと満足できるお店との相性が抜群です。</p>
+                 <div class="genre-section">
+                <p class="genre-title">おすすめジャンル</p>
+                <p><SPAN CLASS="MEDAL">１位</SPAN>ラーメン</p>
+                <p><SPAN CLASS="MEDAL">２位</SPAN>ファーストフード</p>
+                <p><SPAN CLASS="MEDAL">３位</SPAN>丼もの</p>
+                <div class="shop-section">
+                <h3>おすすめのお店</h3>
 
+                <ul>
+                    <li>
+                    <a href="https://tabelog.com/tokyo/A1305/A130501/13160149/" target="_blank">
+                        池袋商店
+                    </a>
+                    </li>
+
+                    <li>
+                    <a href="https://tabelog.com/tokyo/A1305/A130501/13018266/" target="_blank">
+                        中華そば 青葉 池袋サンシャイン店
+                    </a>
+                    </li>
+                </ul>
+                </div>
 
                 <% elsif @perfume.question == "1221" %>
+                <div class="tweet kaitaku-result">
                 <h2>開拓派</h2>
-                <p>気になるお店を見つけると、つい挑戦したくなるあなた。定番よりも新しい発見やワクワク感を楽しめるタイプです。</p>
-                <p>おすすめジャンル</p>
-                <p>1位韓国料理</p>
-                <p>2位カレー</p>
-                <p>3位中華</p>
+                 <%= image_tag "fox.png", class: "result-illustration" %>
+                <p class="result-description">気になるお店を見つけると、つい挑戦したくなるあなた。<br>定番よりも新しい発見やワクワク感を楽しめるタイプです。</p>
+                 <div class="genre-section">
+                <p class="genre-title">おすすめジャンル</p>
+                <p><SPAN CLASS="MEDAL">１位</SPAN>韓国料理</p>
+                <p><SPAN CLASS="MEDAL">２位</SPAN>カレー</p>
+                <p><SPAN CLASS="MEDAL">３位</SPAN>中華</p>
+                <div class="shop-section">
+                <h3>おすすめのお店</h3>
 
+                <ul>
+                    <li>
+                    <a href="https://tabelog.com/tokyo/A1305/A130501/13128035/" target="_blank">
+                        にっこりマッコリ 池袋店
+                    </a>
+                    </li>
+
+                    <li>
+                    <a href="https://tabelog.com/tokyo/A1305/A130501/13306382/" target="_blank">
+                        韓国料理屋 きむん家 池袋店
+                    </a>
+                    </li>
+                </ul>
+                </div>
 
                 <% elsif @perfume.question == "1222" %>
+                 <div class="tweet sakumesi-result">
                 <h2>開拓派</h2>
-                <p>気になるお店を見つけると、つい挑戦したくなるあなた。定番よりも新しい発見やワクワク感を楽しめるタイプです。</p>
-                <p>おすすめジャンル</p>
-                <p>1位カレー</p>
-                <p>2位中華</p>
-                <p>3位韓国料理</p>
+                 <%= image_tag "fox.png", class: "result-illustration" %>
+                <p class="result-description">気になるお店を見つけると、つい挑戦したくなるあなた。<br>定番よりも新しい発見やワクワク感を楽しめるタイプです。</p>
+                 <div class="genre-section">
+                <p class="genre-title">おすすめジャンル</p>
+                <p><SPAN CLASS="MEDAL">１位</SPAN>カレー</p>
+                <p><SPAN CLASS="MEDAL">２位</SPAN>中華</p>
+                <p><SPAN CLASS="MEDAL">３位</SPAN>韓国料理</p>
+
+                <div class="shop-section">
+                <h3>おすすめのお店</h3>
+
+                <ul>
+                    <li>
+                    <a href="https://tabelog.com/tokyo/A1305/A130501/13297753/" target="_blank">
+                        ステーキライスとカレーの店 センタービーフ 池袋店
+                    </a>
+                    </li>
+
+                    <li>
+                    <a href="https://tabelog.com/tokyo/A1305/A130501/13283348/" target="_blank">
+                        カレーは飲み物。 池袋本店
+                    </a>
+                    </li>
+                </ul>
+                </div>
 
                 <% elsif @perfume.question == "2111" %>
+                 <div class="tweet sakumesi-result">
                 <h2>のんびり派</h2>
-                <p>一人の時間を大切にするあなたには、落ち着いて過ごせるお店がおすすめ！食事だけでなく、その場の雰囲気や居心地も楽しみたいタイプです。</p>
-                <p>おすすめジャンル</p>
-                <p>1位喫茶店</p>
-                <p>2位集中カフェ</p>
-                <p>3位軽食カフェ</p>
+                 <%= image_tag "cat.png", class: "result-illustration" %>
+                <p class="result-description">一人の時間を大切にするあなたには、落ち着いて過ごせるお店がおすすめ！<br>食事だけでなく、その場の雰囲気や居心地も楽しみたいタイプです。</p>
+                 <div class="genre-section">
+                <p class="genre-title">おすすめジャンル</p>
+                <p><SPAN CLASS="MEDAL">１位</SPAN>喫茶店</p>
+                <p><SPAN CLASS="MEDAL">２位</SPAN>集中カフェ</p>
+                <p><SPAN CLASS="MEDAL">３位</SPAN>軽食カフェ</p>
+                <div class="shop-section">
+                <h3>おすすめのお店</h3>
+
+                <ul>
+                    <li>
+                    <a href="https://tabelog.com/tokyo/A1305/A130501/13210443/" target="_blank">
+                        梟書茶房
+                    </a>
+                    </li>
+
+                    <li>
+                    <a href="https://tabelog.com/tokyo/A1305/A130501/13012476/" target="_blank">
+                        服部珈琲舎
+                    </a>
+                    </li>
+                </ul>
+                </div>
+
 
                 <% elsif @perfume.question == "2112" %>
+                 <div class="tweet sakumesi-result">
                 <h2>じっくりごはん派</h2>
-                <p>せっかくの外食だからこそ、食事そのものを楽しみたいあなた。一人だからこそ、自分のペースでゆっくり味わえるお店が向いています。</p>
-                <p>おすすめジャンル</p>
-                <p>1位イタリアン</p>
-                <p>2位和食</p>
-                <p>3位洋食</p>
+                 <%= image_tag "tanuki.png", class: "result-illustration" %>
+                <p class="result-description">せっかくの外食だからこそ、食事そのものを楽しみたいあなた。<br>一人だからこそ、自分のペースでゆっくり味わえるお店が向いています。</p>
+                 <div class="genre-section">
+                <p class="genre-title">おすすめジャンル</p>
+                <p><SPAN CLASS="MEDAL">１位</SPAN>イタリアン</p>
+                <p><SPAN CLASS="MEDAL">２位</SPAN>和食</p>
+                <p><SPAN CLASS="MEDAL">３位</SPAN>洋食</p>
+
+                <div class="shop-section">
+                <h3>おすすめのお店</h3>
+
+                <ul>
+                    <li>
+                    <a href="https://tabelog.com/tokyo/A1305/A130501/13086527/" target="_blank">
+                        イタリアン・トマトカフェジュニア 池袋西口店
+                    </a>
+                    </li>
+
+                    <li>
+                    <a href="https://tabelog.com/tokyo/A1305/A130501/13024322/" target="_blank">
+                        イタリアンダイニングDONA 池袋ホープセンター店
+                    </a>
+                    </li>
+                </ul>
+                </div>
+
 
                 <% elsif @perfume.question == "2121" %>
+                 <div class="tweet sakumesi-result">
                <h2>のんびり派</h2>
-                <p>一人の時間を大切にするあなたには、落ち着いて過ごせるお店がおすすめ！食事だけでなく、その場の雰囲気や居心地も楽しみたいタイプです。</p>
-                <p>おすすめジャンル</p>
-                <p>1位軽食カフェ</p>
-                <p>2位喫茶店</p>
-                <p>3位集中カフェ</p>
+                <%= image_tag "cat.png", class: "result-illustration" %>
+                <p class="result-description">一人の時間を大切にするあなたには、落ち着いて過ごせるお店がおすすめ！<br>食事だけでなく、その場の雰囲気や居心地も楽しみたいタイプです。</p>
+                 <div class="genre-section">
+                <p class="genre-title">おすすめジャンル</p>
+                <p><SPAN CLASS="MEDAL">１位</SPAN>軽食カフェ</p>
+                <p><SPAN CLASS="MEDAL">２位</SPAN>喫茶店</p>
+                <p><SPAN CLASS="MEDAL">３位</SPAN>集中カフェ</p>
 
+                <div class="shop-section">
+                <h3>おすすめのお店</h3>
+
+                <ul>
+                    <li>
+                    <a href="https://tabelog.com/tokyo/A1305/A130501/13024638/" target="_blank">
+                        ラ・メゾン アンソレイユターブル ルミネ池袋店
+                    </a>
+                    </li>
+
+                    <li>
+                    <a href="https://tabelog.com/tokyo/A1305/A130501/13248046/" target="_blank">
+                        カフェ カルディーノ 池袋ショッピングパーク店
+                    </a>
+                    </li>
+                </ul>
+                </div>
 
                 <% elsif @perfume.question == "2122" %>
+                 <div class="tweet sakumesi-result">
                <h2>じっくりごはん派</h2>
-                <p>せっかくの外食だからこそ、食事そのものを楽しみたいあなた。一人だからこそ、自分のペースでゆっくり味わえるお店が向いています。</p>
-                <p>おすすめジャンル</p>
-                <p>1位洋食</p>
-                <p>2位イタリアン</p>
-                <p>3位和食</p>
+                <%= image_tag "tanuki.png", class: "result-illustration" %>
+                <p class="result-description">せっかくの外食だからこそ、食事そのものを楽しみたいあなた。<br>一人だからこそ、自分のペースでゆっくり味わえるお店が向いています。</p>
+                 <div class="genre-section">
+                <p class="genre-title">おすすめジャンル</p>
+                <p><SPAN CLASS="MEDAL">１位</SPAN>洋食</p>
+                <p><SPAN CLASS="MEDAL">２位</SPAN>イタリアン</p>
+                <p><SPAN CLASS="MEDAL">３位</SPAN>和食</p>
+
+                <div class="shop-section">
+                <h3>おすすめのお店</h3>
+
+                <ul>
+                    <li>
+                    <a href="https://tabelog.com/tokyo/A1305/A130501/13003865/" target="_blank">
+                        タカセ池袋本店3階
+                    </a>
+                    </li>
+
+                    <li>
+                    <a href="https://tabelog.com/tokyo/A1305/A130501/13023112/" target="_blank">
+                        66DINING 六本木六丁目食堂 池袋東武店
+                    </a>
+                    </li>
+                </ul>
+                </div>
 
                 <% elsif @perfume.question == "2211" %>
+                 <div class="tweet sakumesi-result">
                <h2>サク飯派</h2>
-                <p>気軽さと効率を大切にするあなた。今食べたい！」と思ったときにサッと入れて、サッと満足できるお店との相性が抜群です。</p>
-                <p>おすすめジャンル</p>
-                <p>1位丼もの</p>
-                <p>2位ラーメン</p>
-                <p>3位ファーストフード</p>
+                <%= image_tag "rabbit.png", class: "result-illustration" %>
+                <p class="result-description">気軽さと効率を大切にするあなた。<br>「今食べたい！」と思ったときにサッと入れてサッと満足できるお店との相性が抜群です。</p>
+                 <div class="genre-section">
+                <p class="genre-title">おすすめジャンル</p>
+                <p><SPAN CLASS="MEDAL">１位</SPAN>丼もの</p>
+                <p><SPAN CLASS="MEDAL">２位</SPAN>ラーメン</p>
+                <p><SPAN CLASS="MEDAL">３位</SPAN>ファーストフード</p>
+                <div class="shop-section">
+                <h3>おすすめのお店</h3>
+
+                <ul>
+                    <li>
+                    <a href="https://tabelog.com/tokyo/A1305/A130501/13045939/" target="_blank">
+                        かつや 池袋西口店
+                    </a>
+                    </li>
+
+                    <li>
+                    <a href="https://tabelog.com/tokyo/A1305/A130501/13303741/" target="_blank">
+                        ごちとん 池袋西口店
+                    </a>
+                    </li>
+                </ul>
+                </div>
 
 
                 <% elsif @perfume.question == "2212" %>
+                 <div class="tweet sakumesi-result">
                 <h2>サク飯派</h2>
-                <p>気軽さと効率を大切にするあなた。今食べたい！」と思ったときにサッと入れて、サッと満足できるお店との相性が抜群です。</p>
-                <p>おすすめジャンル</p>
-                <p>1位ファーストフード</p>
-                <p>2位丼もの</p>
-                <p>3位ラーメン</p>
+                 <%= image_tag "rabbit.png", class: "result-illustration" %>
+                <p class="result-description">気軽さと効率を大切にするあなた。<br>「今食べたい！」と思ったときにサッと入れてサッと満足できるお店との相性が抜群です。</p>
+                 <div class="genre-section">
+                <p class="genre-title">おすすめジャンル</p>
+                <p><SPAN CLASS="MEDAL">１位</SPAN>ファーストフード</p>
+                <p><SPAN CLASS="MEDAL">２位</SPAN>丼もの</p>
+                <p><SPAN CLASS="MEDAL">３位</SPAN>ラーメン</p>
+                <div class="shop-section">
+                <h3>おすすめのお店</h3>
+
+                <ul>
+                    <li>
+                    <a href="https://tabelog.com/tokyo/A1305/A130501/13108671/" target="_blank">
+                        モスバーガー 池袋東店
+                    </a>
+                    </li>
+
+                    <li>
+                    <a href="https://tabelog.com/tokyo/A1305/A130501/13319054/" target="_blank">
+                        ゼッテリア 池袋東口店 
+                    </a>
+                    </li>
+                </ul>
+                </div>
 
 
                 <% elsif @perfume.question == "2221" %>
+                 <div class="tweet sakumesi-result">
                 <h2>開拓派</h2>
-                <p>気になるお店を見つけると、つい挑戦したくなるあなた。定番よりも新しい発見やワクワク感を楽しめるタイプです。</p>
-                <p>おすすめジャンル</p>
-                <p>1位中華</p>
-                <p>2位韓国料理</p>
-                <p>3位カレー</p>
+                 <%= image_tag "fox.png", class: "result-illustration" %>
+                <p class="result-description">気になるお店を見つけると、つい挑戦したくなるあなた。<br>定番よりも新しい発見やワクワク感を楽しめるタイプです。</p>
+                 <div class="genre-section">
+                <p class="genre-title">おすすめジャンル</p>
+                <p><SPAN CLASS="MEDAL">１位</SPAN>中華</p>
+                <p><SPAN CLASS="MEDAL">２位</SPAN>韓国料理</p>
+                <p><SPAN CLASS="MEDAL">３位</SPAN>カレー</p>
+
+                <div class="shop-section">
+                <h3>おすすめのお店</h3>
+
+                <ul>
+                    <li>
+                    <a href="https://tabelog.com/tokyo/A1305/A130501/13312988/" target="_blank">
+                        楊國福マーラータン 池袋西口駅前店
+                    </a>
+                    </li>
+
+                    <li>
+                    <a href="https://tabelog.com/tokyo/A1305/A130501/13322747/" target="_blank">
+                        PANDA ZHU
+                    </a>
+                    </li>
+                </ul>
+                </div>
 
 
                 <% elsif @perfume.question == "2222" %>
+                <div class="tweet saikyou-result">
                 <h2>最強タイプ</h2>
-                <p>一人での外食にほとんど抵抗がない、ぼっち飯マスターです。お店のジャンルや雰囲気に縛られず、自分の「食べたい！」を最優先に行動できます。</p>
-                <p>おすすめジャンル</p>
-                <p>1位行きたいお店</p>
-                <p>2位行きたいお店</p>
-                <p>3位行きたいお店</p>
+                 <%= image_tag "dragon.png", class: "result-illustration" %>
+                <p class="result-description">一人での外食にほとんど抵抗がない、ぼっち飯マスターです。<br>お店のジャンルや雰囲気に縛られず、自分の「食べたい！」を最優先に行動できます。</p>
+                 <div class="genre-section">
+                <p class="genre-title">おすすめジャンル</p>
+                <p><SPAN CLASS="MEDAL">１位</SPAN>行きたいお店</p>
+                <p><SPAN CLASS="MEDAL">２位</SPAN>行きたいお店</p>
+                <p><SPAN CLASS="MEDAL">３位</SPAN>行きたいお店</p>
 
 
                 <% end %>
 
         </div>
+    </div>
+
+    <div class="retry-button">
+    <%= link_to "もう一度診断する", new_perfume_path, class: "btn" %>
+    </div>

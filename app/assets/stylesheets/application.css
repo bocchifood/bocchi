@@ -27,7 +27,7 @@ a:hover {
 
 
  body {
-  font-family: "Noto Sans JP", "Hiragino Sans", "Yu Gothic", sans-serif;
+  font-family: 'Zen Maru Gothic', sans-serif;
   background: #f7f3ee; 
   color: #3b3b3b;
   line-height: 1.6;
@@ -106,13 +106,29 @@ a:hover {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  border-radius: 12px;
+  border-radius: 2px;
+  margin-top: 16px;
 }
 
 /* 文字系補助 */
 h1, h2, h3 {
-  font-weight: 500;
-  color: #4a3f35;
+  font-weight: 400;
+  color: #875d36;
+  text-align: center;
+  margin-top: 30px;
+  margin-bottom: 30px !important;
+  font-size: 30px;
+  
+}
+
+.search-title{
+  font-size: 35px !important;
+  margin-bottom: 10px !important;
+}
+
+.post-title{
+  font-size: 27px !important;
+  margin-top: 100px !important;
 }
 
 .home-container {
@@ -143,9 +159,11 @@ h1, h2, h3 {
 }
 
 .home-subtitle {
-  font-size: 20px;
-  color: #584d43;
-  margin-bottom: 350px;
+  font-size: 28px;
+  color: #0a0a0a;
+  margin-bottom: 190px;
+  margin-top: -29px;
+  font-family: 'Zen Old Mincho', serif;
 }
 
 .home-btn {
@@ -324,4 +342,8 @@ h3 {
   background: #ffffff;
 
   font-size: 15px;
+  
+  outline: none;
+  border-color: #a16c2c;
+  box-shadow: 0 0 0 3px rgba(161,108,44,0.15);
 }

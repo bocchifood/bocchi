@@ -209,6 +209,152 @@
 .type-character{
   width:350px;
   display:block;
-  margin:0 auto 20px;
-  margin-right: 120px;
+  margin:0 auto;
+}
+
+
+/*-------------診断結果----------------------------------------------------------*/
+
+.tweet {
+  background: rgba(255,255,255,0.92);
+  border-radius: 25px;
+  padding: 40px 30px;
+  width: 80%;
+  margin: 0 auto;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  line-height: 1.8;
+}
+
+.tweet h2 {
+  text-align: center;
+  font-size: 28px;
+  font-weight: 500;
+  color: #5a4635;
+  margin-bottom: 20px;
+  letter-spacing: 0.05em;
+}
+
+.tweet p {
+  font-size: 18px;
+  color: #3b3b3b;
+  margin-bottom: 10px;
+}
+
+.tweet p:nth-of-type(n+3) {
+  padding-left: 10px;
+}
+
+.tweet p {
+  line-height: 1.9;
+}
+
+.intoro {
+  border-bottom: 1px solid rgba(139,107,74,0.2);
+  padding-bottom: 15px;
+  margin-bottom: 25px;
+}
+
+.intoro h5 {
+  font-size: 18px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  color: #8b6b4a;
+  margin-bottom: 8px;
+}
+
+.intoro p {
+  font-size: 16px;
+  color: #3b3b3b;
+  margin: 0;
+}
+
+.result-illustration {
+  display: block;
+  margin: 20px auto;
+  width: 180px;
+  height: auto;
+}
+
+
+.shop-section {
+  margin-top: 20px;
+  margin-bottom: 20px
+  padding-top: 20px;
+  border-top: 1px solid #e5ddd3;
+}
+
+.shop-section h3 {
+  font-size: 24px;
+  font-weight: 500;
+  color: #5a4635;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.shop-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.shop-section li {
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.shop-section a {
+  color: #8b6b4a;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+.shop-section a:hover {
+  text-decoration: underline;
+}
+
+.retry-button{
+  text-align:center;
+  margin-top: 20px;
+}
+
+
+
+.sakumesi-result{
+  background-image: url("sakumesihaikei.png") !important;
+  min-height: 500px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.saikyou-result{
+  background-image: url("saikyouhaikei.png") !important;
+  min-height: 500px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.shop-section{
+  margin-top:50px;
+}
+
+.result-description{
+  text-align: center;
+  max-width: 650px;
+  margin: 25px auto 40px;
+  line-height: 2;
+  font-size: 18px !important;
+  color: #4a4038;
+}
+
+.genre-section{
+  text-align: center;
+}
+
+.genre-title{
+  font-size: 24px !important;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  color: #875427 !important;
+  margin-bottom: 20px;
 }

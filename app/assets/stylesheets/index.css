@@ -17,6 +17,21 @@
   margin-bottom:40px;
 }
 
+.diagnosis-card h2:first-of-type {
+  text-align: center;
+  font-size: 28px;
+  font-weight: 500;
+  color: #5a4635;
+  margin-bottom: 20px;
+}
+
+.diagnosis-card h2:not(:first-of-type) {
+  text-align: center;
+  font-size: 20px;
+  font-weight: 500;
+  margin-top: 10px;
+}
+
 .start-btn{
   display:inline-block;
   background:#6b4f3a;
